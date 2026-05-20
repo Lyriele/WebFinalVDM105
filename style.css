@@ -1,0 +1,286 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family: system-ui, -apple-system, 'Inter', 'Segoe UI', sans-serif;
+
+    background-image:url("images/background.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.project-box{
+
+    width:700px;
+
+    height:450px;
+
+    background:#f8266f80;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:auto;
+
+    padding:20px;
+
+    overflow:hidden;
+}
+
+.project-box img{
+
+    max-width:100%;
+
+    max-height:100%;
+
+    object-fit:contain;
+
+    border-radius:10px;
+}
+/* TOP BANNER */
+
+.top-banner{
+
+    width:100%;
+
+    height:90px;
+
+    background:#bf184d75;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:
+    0 4px 10px rgba(0,0,0,0.2);
+}
+
+.top-banner h1{
+
+    color:rgb(255, 179, 0);
+
+    font-size:3rem;
+
+    letter-spacing:5px;
+}
+
+/* PROJECT WINDOW */
+
+.project-window{
+
+    width:700px;
+
+    height:420px;
+
+    background:#bf184d75;
+
+    border:3px solid #45a2ff;
+
+    border-radius:15px;
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    padding:30px;
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.25);
+
+    overflow:hidden;
+}
+
+/* PAGES */
+
+.page{
+
+    display:none;
+
+    width:100%;
+
+    height:100%;
+}
+
+/* ACTIVE PAGE */
+
+.active-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+}
+
+/* HOME TEXT */
+
+#home h2{
+
+    font-size:2.5rem;
+
+    margin-bottom:20px;
+
+    color:#000000;
+}
+
+#home p{
+
+    margin-bottom:15px;
+
+    line-height:1.6;
+
+    width:90%;
+}
+
+/* IMAGES */
+
+.page img{
+
+    max-width:100%;
+
+    max-height:100%;
+
+    border-radius:10px;
+}
+
+/* ANIMATION */
+
+.page object{
+
+    width:100%;
+
+    height:100%;
+}
+
+/* FLOWERS */
+
+.flower{
+
+    position:absolute;
+
+    width:120px;
+
+    opacity:0.8;
+
+    animation:spin 12s linear infinite;
+}
+
+.flower1{
+
+    left:40px;
+
+    top:180px;
+}
+
+.flower2{
+
+    right:40px;
+
+    bottom:180px;
+}
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+    }
+
+    to{
+
+        transform:rotate(360deg);
+    }
+}
+
+/* BOTTOM NAVIGATION */
+
+.bottom-nav{
+
+    position:absolute;
+
+    bottom:30px;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+.bottom-nav button{
+
+    background: rgba(102, 102, 255, 0.658);
+
+    color:rgb(0, 0, 0);
+
+    border:none;
+
+    padding:15px 25px;
+
+    border-radius:12px;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    box-shadow:
+    0 4px 8px rgba(0,0,0,0.2);
+}
+
+.bottom-nav button:hover{
+
+    background:#d42f7c;
+
+    transform:translateY(-3px);
+}
+
+.project-image{
+
+    max-width:100%;
+
+    max-height:320px;
+
+    border-radius:12px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.2);
+}

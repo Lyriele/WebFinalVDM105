@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>VDM 105 Final Project</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="top-banner">
+
+        <h1>VDM 105</h1>
+
+    </header>
+
+    <img src="images/flower.png"
+    class="flower flower1">
+
+    <img src="images/flower.png"
+    class="flower flower2">
+
+    <main class="project-window">
+
+        <section id="home"
+        class="page active-page">
+
+            <h2>Final Project</h2>
+
+            <p>
+                Hi! I'm Lyriele Blanchard.
+            </p>
+
+            <p>
+                I enjoyed learning about the
+                different ways to edit, create,
+                and design images and animations
+                throughout this semester.
+            </p>
+
+            <p>
+                My goal for this course was to
+                become more familiar with Photoshop
+                and digital art so I could expand
+                my creative mediums.
+            </p>
+
+            <p>
+                I really enjoy drawing and painting,
+                and this class helped me explore
+                creative tools and digital design.
+            </p>
+
+        </section>
+
+        <section id="print"
+        class="page">
+
+            <img src="images/print.png"
+            alt="Print Project">
+
+        </section>
+
+        <section id="contact"
+        class="page">
+
+            <img src="images/contact.png"
+            alt="Contact Project">
+
+        </section>
+
+        <section id="pixel"
+        class="page">
+
+            <img src="images/pixel.png"
+            alt="Pixel Project">
+
+        </section>
+
+        <section id="animation"
+        class="page">
+
+            <object data="images/logo.mp4">
+            </object>
+
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+
+        <button onclick="showPage('home')">
+            Home
+        </button>
+
+        <button onclick="showPage('print')">
+            Print
+        </button>
+
+        <button onclick="showPage('contact')">
+            Contact
+        </button>
+
+        <button onclick="showPage('pixel')">
+            Pixel
+        </button>
+
+        <button onclick="showPage('animation')">
+            Animation
+        </button>
+
+    </nav>
+
+    <script>
+
+        function showPage(pageId){
+
+            const pages =
+            document.querySelectorAll(".page");
+
+            pages.forEach((page) => {
+
+                page.classList.remove("active-page");
+
+            });
+
+            document
+            .getElementById(pageId)
+            .classList.add("active-page");
+        }
+
+    </script>
+
+</body>
+</html>
